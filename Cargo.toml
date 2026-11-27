@@ -1,0 +1,13 @@
+[package]
+name = "numverse-themes"
+version = "0.1.0"
+edition = "2021"
+description = "Crée facilement des thèmes (\"réalités\") pour NUMVERSE, le mod 3D pour calculatrices NumWorks."
+license = "MIT"
+repository = "https://github.com/Antitic/numverse-themes"
+readme = "README.md"
+keywords = ["numworks", "numverse", "theme", "raycasting", "texture"]
+categories = ["graphics", "rendering"]
+
+[dependencies]
+image = { version = "0.25", default-features = false, features = ["png"] }
