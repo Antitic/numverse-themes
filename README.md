@@ -51,14 +51,18 @@ built.mockup(256, 192).save("mockup.png")?;
 let cpp = built.to_cpp("Aurora");
 ```
 
-Lancez l'exemple complet :
+Lancez un exemple complet :
 
 ```sh
-cargo run --example aurora
+cargo run --example aurora   # néon synthwave
+cargo run --example neko     # chats chibi kawaii, DA rose pastel
 ```
 
-Il écrit dans `out/` : les 4 textures en PNG (mur, accent, sol, plafond), un
-aperçu combiné `aurora_mockup.png`, et `aurora.cpp` (le code à coller).
+Chaque exemple écrit dans `out/` : les 4 textures en PNG (mur, accent, sol,
+plafond), un aperçu combiné `*_mockup.png`, et un `*.cpp` (le code à coller).
+
+`examples/neko.rs` montre aussi comment dessiner une forme précise (tête de
+chat, coeurs) avec `Canvas::paint`, au lieu des seuls motifs tout faits.
 
 ## Motifs disponibles sur `Canvas`
 
